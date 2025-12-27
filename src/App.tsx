@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { CopyToClipboard } from "react-copy-to-clipboard";
 import toast, { Toaster } from "react-hot-toast";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import { ChevronUpDownIcon, ClipboardDocumentIcon } from '@heroicons/react/24/outline'
 
@@ -181,6 +182,7 @@ ${hostname || "External Group"} = select, policy-path=${convertedUrl}
       </main>
 
       <Toaster />
+      <SpeedInsights />
     </div>
   );
 }
